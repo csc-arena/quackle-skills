@@ -1,6 +1,9 @@
 # quackle-skills
 
-Devin skills for [Quackle](https://github.com/quackle/quackle), the crossword game AI and analysis tool.
+
+Devin skills for playing against [Quackle](https://github.com/quackle/quackle), the crossword game AI and analysis tool.
+
+[![Devin teaches itself Scrabble.](https://img.youtube.com/vi/FaMmUAmK6iM/hqdefault.jpg)](https://www.youtube.com/watch?v=FaMmUAmK6iM)
 
 | Skill | Purpose |
 | --- | --- |
