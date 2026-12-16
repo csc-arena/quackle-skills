@@ -3,7 +3,11 @@
 
 Devin skills for playing against [Quackle](https://github.com/quackle/quackle), the crossword game AI and analysis tool.
 
-[![Devin teaches itself Scrabble.](https://img.youtube.com/vi/FaMmUAmK6iM/hqdefault.jpg)](https://www.youtube.com/watch?v=FaMmUAmK6iM)
+<div align="center">
+
+[![Devin teaches itself Scrabble.](https://img.youtube.com/vi/FaMmUAmK6iM/maxresdefault.jpg)](https://www.youtube.com/watch?v=FaMmUAmK6iM)
+
+</div>
 
 | Skill | Purpose |
 | --- | --- |
