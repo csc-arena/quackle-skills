@@ -6,8 +6,9 @@ Devin skills for playing against [Quackle](https://github.com/quackle/quackle), 
 <div align="center">
 
 [![Devin teaches itself Scrabble.](https://img.youtube.com/vi/FaMmUAmK6iM/maxresdefault.jpg)](https://www.youtube.com/watch?v=FaMmUAmK6iM)
-
 </div>
+
+Click to see a video of Devin playing Scrabble against Quackle. This is not about devin writing an engine to come up with the moves but using it's own harness and LLM calls to decide on the best move.
 
 | Skill | Purpose |
 | --- | --- |
